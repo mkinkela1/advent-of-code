@@ -27,12 +27,34 @@ elif [ -d ../../../libs/z3 ]; then
     Z3_PATH="../../../libs/z3"
 fi
 
+# Find MD5 library path
+MD5_PATH=""
+if [ -d md5 ]; then
+    MD5_PATH="md5"
+elif [ -d ../../libs/md5 ]; then
+    MD5_PATH="../../libs/md5"
+elif [ -d ../libs/md5 ]; then
+    MD5_PATH="../libs/md5"
+elif [ -d ../../../libs/md5 ]; then
+    MD5_PATH="../../../libs/md5"
+fi
+
 # Build compilation command
 COMPILE_CMD="g++ -std=c++26 -O3 $FILENAME"
 
 # Add Z3 library if found
 if [ -n "$Z3_PATH" ]; then
     COMPILE_CMD="$COMPILE_CMD -I $Z3_PATH/include -L $Z3_PATH/bin -lz3 -Wl,-rpath,\"@loader_path/$Z3_PATH/bin\""
+fi
+
+# Add MD5 library if found (build static lib with libs/md5/build.sh if missing)
+if [ -n "$MD5_PATH" ]; then
+    if [ ! -f "$MD5_PATH/bin/libmd5.a" ] && [ -f "$MD5_PATH/build.sh" ]; then
+        bash "$MD5_PATH/build.sh"
+    fi
+    if [ -f "$MD5_PATH/bin/libmd5.a" ]; then
+        COMPILE_CMD="$COMPILE_CMD -I $MD5_PATH/include -L $MD5_PATH/bin -lmd5"
+    fi
 fi
 
 COMPILE_CMD="$COMPILE_CMD -o $FILENAME_WITHOUT_EXT"

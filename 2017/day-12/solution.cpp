@@ -108,8 +108,8 @@ auto main() -> int {
   auto part2Result = aoc.part2();
   end = chrono::high_resolution_clock::now();
   auto duration_ms = chrono::duration_cast<chrono::milliseconds>(end - start);
-  cout << "Part 2: " << part2Result << " (Time: " << duration.count() << " ms)"
-       << endl;
+  cout << "Part 2: " << part2Result << " (Time: " << duration_ms.count()
+       << " ms)" << endl;
 
   return 0;
 }

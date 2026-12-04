@@ -1,3 +1,4 @@
+#include "../../utils/format_duration.h"
 #include "../../utils/split.h"
 #include <algorithm>
 #include <array>
@@ -47,15 +48,15 @@ auto main() -> int {
   auto part1TestResult = test1.part1();
   auto end = chrono::high_resolution_clock::now();
   auto duration = chrono::duration_cast<chrono::microseconds>(end - start);
-  cout << "Part 1 test: " << part1TestResult << " (Time: " << duration.count()
-       << " μs)" << endl;
+  cout << "Part 1 test: " << part1TestResult
+       << " (Time: " << format_duration(duration) << ")" << endl;
 
   start = chrono::high_resolution_clock::now();
   auto part1Result = aoc.part1();
   end = chrono::high_resolution_clock::now();
   duration = chrono::duration_cast<chrono::microseconds>(end - start);
-  cout << "Part 1: " << part1Result << " (Time: " << duration.count() << " μs)"
-       << endl;
+  cout << "Part 1: " << part1Result << " (Time: " << format_duration(duration)
+       << ")" << endl;
 
   cout << "--------------------------" << endl;
 
@@ -63,16 +64,15 @@ auto main() -> int {
   auto part2TestResult = test2.part2();
   end = chrono::high_resolution_clock::now();
   duration = chrono::duration_cast<chrono::microseconds>(end - start);
-  cout << "Part 2 test: " << part2TestResult << " (Time: " << duration.count()
-       << " μs)" << endl;
+  cout << "Part 2 test: " << part2TestResult
+       << " (Time: " << format_duration(duration) << ")" << endl;
 
   start = chrono::high_resolution_clock::now();
   auto part2Result = aoc.part2();
   end = chrono::high_resolution_clock::now();
-  auto duration_ms = chrono::duration_cast<chrono::milliseconds>(end - start);
-  cout << "Part 2: " << part2Result << " (Time: " << duration.count() << " ms)"
-       << endl;
+  duration = chrono::duration_cast<chrono::microseconds>(end - start);
+  cout << "Part 2: " << part2Result << " (Time: " << format_duration(duration)
+       << ")" << endl;
 
   return 0;
 }
-
