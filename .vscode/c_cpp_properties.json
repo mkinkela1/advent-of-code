@@ -3,13 +3,18 @@
     {
       "name": "macos-clang-arm64",
       "includePath": [
-        "${workspaceFolder}/**"
+        "${workspaceFolder}",
+        "${workspaceFolder}/**",
+        "${workspaceFolder}/libs/z3/include",
+        "${workspaceFolder}/libs/md5/include"
       ],
       "defines": [],
-      "macFrameworkPath": [],
-      "compilerPath": "/usr/bin/clang",
+      "macFrameworkPath": [
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks"
+      ],
+      "compilerPath": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
       "cStandard": "c17",
-      "cppStandard": "c++20",
+      "cppStandard": "c++26",
       "intelliSenseMode": "macos-clang-arm64"
     }
   ],

@@ -1,0 +1,1027 @@
+[
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-1",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-1/day1.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day1.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-10",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-10/day10.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day10.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-11",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-11/day11.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day11.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-12",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-12/day12.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day12.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-13",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-13/day13.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day13.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-14",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-14/day14.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day14.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-15",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-15/day15.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day15.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-16",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-16/day16.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day16.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-17",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-17/day17.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day17.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-18",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-18/day18.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day18.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-19",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-19/day19.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day19.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-2",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-2/day2.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day2.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-20",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-20/day20.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day20.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-21",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-21/day21.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day21.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-22",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-22/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-23",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-23/day23.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day23.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-24",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-24/day24.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day24.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-25",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-25/day25.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day25.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-3",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-3/day3.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day3.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-5",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-5/day5.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day5.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-6",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-6/day6.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day6.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-7",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-7/day7.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day7.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-8",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-8/day8.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day8.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-9",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2015/day-9/day9.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day9.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-1",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-1/day1.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day1.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-12",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-12/day12.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day12.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-13",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-13/day13.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day13.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-14",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-14/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-16",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-16/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-17",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-17/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-18",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-18/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-2",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-2/day2.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day2.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-20",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-20/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-24",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-24/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-25",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-25/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-3",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-3/day3.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day3.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-4",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-4/day4.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day4.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-6",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-6/day6.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day6.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-7",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-7/day7.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day7.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-8",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-8/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-9",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2016/day-9/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-1",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-1/day1.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day1.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-10",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-10/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-12",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-12/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-2",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-2/day2.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day2.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-23",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-23/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-3",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-3/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-4",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-4/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-5",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-5/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-6",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-6/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-7",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-7/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-7",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-7/tempCodeRunnerFile.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c tempCodeRunnerFile.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-8",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-8/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-9",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2017/day-9/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2018/day-1",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2018/day-1/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2018/day-2",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2018/day-2/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2018/day-23",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2018/day-23/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2018/day-3",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2018/day-3/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2018/day-5",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2018/day-5/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2018/day-6",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2018/day-6/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2018/day-7",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2018/day-7/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2018/day-8",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2018/day-8/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2018/day-8",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2018/day-8/tempCodeRunnerFile.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c tempCodeRunnerFile.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2019/day-1",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2019/day-1/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2019/day-2",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2019/day-2/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2019/day-3",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2019/day-3/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2019/day-4",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2019/day-4/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-1",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-1/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-10",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-10/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-11",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-11/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-12",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-12/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-13",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-13/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-2",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-2/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-3",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-3/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-4",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-4/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-5",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-5/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-6",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-6/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-7",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-7/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-8",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-8/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-9",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2020/day-9/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-1",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-1/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-10",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-10/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-14",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-14/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-15",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-15/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-15",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-15/tempCodeRunnerFile.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c tempCodeRunnerFile.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-2",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-2/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-21",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-21/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-3",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-3/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-4",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-4/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-5",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-5/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-6",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-6/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-6",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-6/tempCodeRunnerFile.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c tempCodeRunnerFile.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-7",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-7/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-9",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-9/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-9",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2021/day-9/tempCodeRunnerFile.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c tempCodeRunnerFile.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-1",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-1/day1-part-2.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day1-part-2.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-1",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-1/day1.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day1.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-10",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-10/day10-part2.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day10-part2.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-10",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-10/day10.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day10.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-11",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-11/day11-part2.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day11-part2.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-11",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-11/day11.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day11.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-12",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-12/day12-part2-improved.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day12-part2-improved.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-12",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-12/day12-part2.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day12-part2.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-12",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-12/day12.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day12.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-14",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-14/day14-part2.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day14-part2.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-14",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-14/day14.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day14.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-15",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-15/day15-part2.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day15-part2.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-15",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-15/day15.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day15.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-16",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-16/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-18",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-18/day18-part2.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day18-part2.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-18",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-18/day18.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day18.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-19",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-19/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-2",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-2/day2-part2.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day2-part2.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-2",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-2/day2.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day2.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-20",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-20/day20-part2.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day20-part2.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-20",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-20/day20.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day20.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-21",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-21/day21-part2.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day21-part2.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-21",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-21/day21.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day21.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-22",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-22/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-23",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-23/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-24",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-24/day24-part2.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day24-part2.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-24",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-24/day24.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day24.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-25",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-25/day25.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day25.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-3",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-3/day3-part2.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day3-part2.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-3",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-3/day3.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day3.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-4",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-4/day4-part2.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day4-part2.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-4",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-4/day4.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day4.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-5",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-5/day5-part2.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day5-part2.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-5",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-5/day5.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day5.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-6",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-6/day6-part2.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day6-part2.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-6",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-6/day6.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day6.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-7",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-7/day7-part2.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day7-part2.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-7",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-7/day7.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day7.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-8",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-8/day8-part2.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day8-part2.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-8",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-8/day8.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day8.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-9",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-9/day9-part2.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day9-part2.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-9",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2022/day-9/day9.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day9.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-1",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-1/day1.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c day1.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-10",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-10/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-11",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-11/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-12",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-12/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-13",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-13/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-14",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-14/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-15",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-15/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-16",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-16/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-17",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-17/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-18",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-18/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-19",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-19/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-2",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-2/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-21",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-21/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-22",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-22/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-23",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-23/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-24",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-24/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-25",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-25/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-3",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-3/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-4",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-4/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-5",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-5/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-6",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-6/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-7",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-7/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-8",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-8/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-9",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2023/day-9/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-1",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-1/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-10",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-10/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-11",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-11/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-12",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-12/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-13",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-13/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-14",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-14/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-15",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-15/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-16",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-16/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-17",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-17/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-18",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-18/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-19",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-19/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-2",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-2/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-20",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-20/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-21",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-21/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-22",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-22/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-23",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-23/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-24",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-24/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-25",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-25/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-3",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-3/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-4",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-4/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-5",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-5/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-6",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-6/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-7",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-7/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-8",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-8/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-9",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2024/day-9/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-1",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-1/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-10",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-10/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-11",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-11/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-11",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-11/tempCodeRunnerFile.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c tempCodeRunnerFile.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-12",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-12/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-2",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-2/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-3",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-3/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-4",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-4/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-5",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-5/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-6",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-6/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-7",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-7/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-8",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-8/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-9",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2025/day-9/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2026/day-1",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2026/day-1/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2026/day-2",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2026/day-2/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2026/day-3",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2026/day-3/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2026/day-4",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2026/day-4/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code/2026/day-5",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/2026/day-5/solution.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution.cpp"
+  },
+  {
+    "directory": "/Users/matteokinkela/Documents/projects/advent-of-code",
+    "file": "/Users/matteokinkela/Documents/projects/advent-of-code/solution_template.cpp",
+    "command": "clang++ -std=c++26 -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/z3/include -I/Users/matteokinkela/Documents/projects/advent-of-code/libs/md5/include -c solution_template.cpp"
+  }
+]

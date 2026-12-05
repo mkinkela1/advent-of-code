@@ -61,11 +61,20 @@
     "typeinfo": "cpp",
     "algorithm": "cpp"
   },
-  "C_Cpp.errorSquiggles": "disabled",
+  "clangd.path": "/opt/homebrew/opt/llvm/bin/clangd",
+  "clangd.checkUpdates": false,
+  "clangd.arguments": ["--background-index", "--clang-tidy=false"],
+  "clangd.fallbackFlags": [
+    "-std=c++26",
+    "-Ilibs/z3/include",
+    "-Ilibs/md5/include"
+  ],
+  "C_Cpp.intelliSenseEngine": "disabled",
   "extensions.ignoreRecommendations": true,
   "debug.toolBarLocation": "docked",
   "debug.internalConsoleOptions": "openOnSessionStart",
-  "C_Cpp.default.configurationProvider": "ms-vscode.cpptools",
+  "python.terminal.activateEnvironment": false,
+  "python.terminal.activateEnvInCurrentTerminal": false,
   "code-runner.runInTerminal": true,
   "C_Cpp.debugShortcut": false,
   "code-runner.executorMap": {

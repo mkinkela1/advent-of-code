@@ -1,0 +1,7 @@
+CompileFlags:
+  Add:
+    - -std=c++26
+    - -Ilibs/z3/include
+    - -Ilibs/md5/include
+  Remove:
+    - -march=*
