@@ -62,6 +62,7 @@
     "algorithm": "cpp"
   },
   "clangd.path": "/opt/homebrew/opt/llvm/bin/clangd",
+  "clangd.enableFormatting": true,
   "clangd.checkUpdates": false,
   "clangd.arguments": ["--background-index", "--clang-tidy=false"],
   "clangd.fallbackFlags": [
@@ -81,5 +82,13 @@
     "cpp": "$workspaceRoot/run_cpp.sh $dir $fileName $fileNameWithoutExt"
   },
   "code-runner.saveFileBeforeRun": true,
-  "code-runner.clearPreviousOutput": true
+  "code-runner.clearPreviousOutput": true,
+  "[cpp]": {
+    "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd",
+    "editor.formatOnSave": true
+  },
+  "[c]": {
+    "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd",
+    "editor.formatOnSave": true
+  }
 }
